@@ -1,0 +1,6 @@
+.git
+*.md
+README.md
+Dockerfile
+.dockerignore
+config.json

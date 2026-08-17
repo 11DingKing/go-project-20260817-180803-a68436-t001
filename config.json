@@ -1,0 +1,8 @@
+{
+  "listen_addr": ":52160",
+  "data_file": "/data/state.json",
+  "snapshot_interval_seconds": 15,
+  "epidemic_interval_seconds": 30,
+  "transport_task_timeout": "10m",
+  "disinfection_task_timeout": "5m"
+}
